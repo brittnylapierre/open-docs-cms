@@ -6,7 +6,7 @@ const meta: MetaRecord = {
     title: "Home",
     theme: {
       copyPage: true,
-      layout: "default",
+      layout: "full",
       toc: false,
       timestamp: false,
       typesetting: "article",
